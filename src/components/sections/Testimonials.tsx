@@ -8,13 +8,13 @@ import { testimonials } from '../../data/testimonials'
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="bg-primary-50 px-4 py-20 lg:py-28">
+    <section id="testimonials" className="bg-primary-50 px-4 py-16 sm:px-6 sm:py-20 lg:py-28">
       <div className="mx-auto max-w-7xl">
-        <AnimatedSection className="mx-auto mb-16 max-w-2xl text-center">
-          <span className="mb-4 inline-block rounded-full bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
+        <AnimatedSection className="mx-auto mb-10 max-w-2xl text-center sm:mb-16">
+          <span className="mb-3 inline-block rounded-full bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary sm:mb-4">
             Depoimentos
           </span>
-          <h2 className="font-heading text-3xl font-bold text-gray-900 lg:text-5xl">
+          <h2 className="font-heading text-2xl font-bold text-gray-900 sm:text-3xl lg:text-5xl">
             O que dizem nossos{' '}
             <span className="text-primary">clientes e licenciados</span>
           </h2>
@@ -23,7 +23,7 @@ export default function Testimonials() {
         <AnimatedSection>
           <Swiper
             modules={[Autoplay, Pagination]}
-            spaceBetween={24}
+            spaceBetween={16}
             slidesPerView={1}
             autoplay={{ delay: 5000, disableOnInteraction: false }}
             pagination={{ clickable: true }}

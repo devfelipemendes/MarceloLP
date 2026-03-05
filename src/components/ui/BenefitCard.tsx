@@ -15,7 +15,7 @@ export default function BenefitCard({ icon: Icon, title, description, index }: B
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className="group rounded-2xl border border-primary/10 bg-white p-8 transition-all hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/10"
+      className="group rounded-xl border border-primary/10 bg-white p-5 transition-all hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/10 sm:rounded-2xl sm:p-8"
     >
       <motion.div
         animate={{ y: [0, -4, 0] }}

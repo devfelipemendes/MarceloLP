@@ -14,6 +14,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -21,8 +22,21 @@ body {
   font-family: var(--font-body);
   color: #333;
   background-color: #fff;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Swiper pagination bullets */
+.swiper-pagination-bullet-active {
+  background: #199D71 !important;
+}
+
+/* Ensure images don't overflow */
+img, video, svg {
+  max-width: 100%;
+  height: auto;
 }
 
 ::-webkit-scrollbar {

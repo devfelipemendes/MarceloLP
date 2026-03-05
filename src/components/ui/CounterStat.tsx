@@ -12,7 +12,7 @@ export default function CounterStat({ end, suffix = '', label }: CounterStatProp
 
   return (
     <div ref={ref} className="text-center">
-      <div className="font-heading text-4xl font-extrabold text-primary lg:text-5xl">
+      <div className="font-heading text-2xl font-extrabold text-primary sm:text-4xl lg:text-5xl">
         {inView ? <CountUp end={end} duration={2.5} separator="." /> : '0'}
         {suffix}
       </div>

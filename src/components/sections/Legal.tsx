@@ -3,14 +3,14 @@ import AnimatedSection from '../ui/AnimatedSection'
 
 export default function Legal() {
   return (
-    <section className="bg-white px-4 py-20 lg:py-28">
+    <section className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:py-28">
       <div className="mx-auto max-w-7xl">
-        <div className="grid items-center gap-12 lg:grid-cols-2">
+        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
           <AnimatedSection direction="left">
             <span className="mb-4 inline-block rounded-full bg-primary-50 px-4 py-1.5 text-sm font-semibold text-primary">
               Legalidade
             </span>
-            <h2 className="font-heading text-3xl font-bold text-gray-900 lg:text-5xl">
+            <h2 className="font-heading text-2xl font-bold text-gray-900 sm:text-3xl lg:text-5xl">
               A iGreen Energy é{' '}
               <span className="text-primary">100% legalizada</span>
             </h2>
@@ -52,7 +52,7 @@ export default function Legal() {
               ].map((item) => (
                 <div
                   key={item.title}
-                  className="rounded-2xl border border-gray-100 bg-gray-50 p-6 transition-all hover:-translate-y-1 hover:shadow-lg"
+                  className="rounded-xl border border-gray-100 bg-gray-50 p-4 transition-all hover:-translate-y-1 hover:shadow-lg sm:rounded-2xl sm:p-6"
                 >
                   <item.icon className="mb-3 h-8 w-8 text-primary" />
                   <h3 className="font-heading font-bold text-gray-900">{item.title}</h3>

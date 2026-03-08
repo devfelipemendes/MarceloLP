@@ -1,35 +1,42 @@
 import { motion } from 'framer-motion'
-import { Star, Award, Trophy, Crown } from 'lucide-react'
+import { Star, Award, Trophy, Crown, Gem } from 'lucide-react'
 import AnimatedSection from '../ui/AnimatedSection'
 
 const steps = [
   {
     icon: Star,
-    level: 'Iniciante',
-    description: 'Comece indicando clientes e ganhe suas primeiras comissões recorrentes.',
-    reward: 'Comissão base',
+    level: 'Senior',
+    description: 'Alcance 10.000 kWh e comece a construir sua renda recorrente.',
+    reward: 'R$ 500/mês',
     color: 'from-primary/80 to-primary',
   },
   {
     icon: Award,
-    level: 'Consultor',
-    description: 'Escale seu negócio com automações e scripts de vendas profissionais.',
-    reward: 'Bônus + comissão',
+    level: 'Gestor',
+    description: 'Atinja 50.000 kWh e desbloqueie a iGreen Experience.',
+    reward: 'R$ 2.000/mês',
     color: 'from-primary to-primary-light',
   },
   {
     icon: Trophy,
     level: 'Executivo',
-    description: 'Lidere uma equipe e multiplique seus ganhos com comissões de equipe.',
-    reward: 'Prêmios + bônus',
+    description: 'Conquiste 150.000 kWh e garanta o Cruzeiro iGreen.',
+    reward: 'R$ 5.000/mês',
     color: 'from-primary-light to-emerald-400',
   },
   {
     icon: Crown,
-    level: 'Diamante',
-    description: 'Alcance o topo com ganhos expressivos e reconhecimento nacional.',
-    reward: 'Viagens + prêmios',
-    color: 'from-emerald-400 to-yellow-400',
+    level: 'Diretor',
+    description: 'Alcance 500.000 kWh e ganhe uma viagem internacional.',
+    reward: 'R$ 25.000/mês',
+    color: 'from-emerald-400 to-amber-400',
+  },
+  {
+    icon: Gem,
+    level: 'Acionista',
+    description: 'Atinja 1.000.000 kWh e conquiste viagem internacional e ganhos máximos.',
+    reward: 'R$ 50.000/mês',
+    color: 'from-amber-400 to-yellow-300',
   },
 ]
 

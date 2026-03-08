@@ -1,11 +1,14 @@
-import { motion } from 'framer-motion'
-import { Youtube, Instagram, Linkedin, MessageCircle } from 'lucide-react'
-import AnimatedSection from '../ui/AnimatedSection'
-import { WHATSAPP_LINKS, SOCIAL_LINKS } from '../../lib/constants'
+import { motion } from "framer-motion";
+import { Instagram, MessageCircle } from "lucide-react";
+import AnimatedSection from "../ui/AnimatedSection";
+import { WHATSAPP_LINKS, SOCIAL_LINKS } from "../../lib/constants";
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-primary-900 px-4 py-16 sm:px-6 sm:py-20 lg:py-28">
+    <section
+      id="contact"
+      className="bg-primary-900 px-4 py-16 sm:px-6 sm:py-20 lg:py-28"
+    >
       <div className="mx-auto max-w-7xl">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
           <AnimatedSection direction="left">
@@ -13,23 +16,48 @@ export default function Contact() {
               Contato
             </span>
             <h2 className="font-heading text-2xl font-bold text-white sm:text-3xl lg:text-5xl">
-              Fale com nosso{' '}
+              Fale com nosso{" "}
               <span className="text-primary-light">consultor</span>
             </h2>
+
+            {/* Consultant photo + info */}
+            <div className="mt-6 flex items-center gap-5 sm:mt-8 sm:gap-6">
+              <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full ring-3 ring-primary-light/40 ring-offset-2 ring-offset-primary-900 sm:h-36 sm:w-36">
+                <img
+                  src="/marcelo.jpg"
+                  alt="Marcelo Pinheiro - Licenciado iGreen Energy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div>
+                <p className="font-heading text-xl font-bold text-white sm:text-2xl">
+                  Marcelo Pinheiro
+                </p>
+                <p className="text-sm text-primary-light sm:text-base">
+                  Licenciado iGreen Energy
+                </p>
+              </div>
+            </div>
+
             <p className="mt-4 text-base leading-relaxed text-white/70 sm:mt-6 sm:text-lg">
-              Bruno Queiroz — Engenheiro Mecânico especializado em Soluções Renováveis, Executivo em
-              Expansão da iGreen Energy e CEO da Net Genius (Agência de Marketing Digital).
+              Empreendedor no setor de telecomunicações há mais de 5 anos,
+              atuando no desenvolvimento de soluções que conectam tecnologia,
+              economia e novos modelos de negócio.
             </p>
-            <p className="mt-3 text-base text-white/70 sm:mt-4 sm:text-lg">
-              Entre em contato para tirar suas dúvidas, conhecer a oportunidade de negócio ou
-              começar a economizar na sua conta de energia.
+            <p className="mt-3 text-base leading-relaxed text-white/70 sm:mt-4 sm:text-lg">
+              Atualmente é licenciado autorizado da iGreen, trabalhando com
+              soluções que integram telecomunicações, redes e energia solar,
+              ajudando pessoas e empresas a reduzirem custos e acessarem serviços
+              mais inteligentes e sustentáveis.
             </p>
 
             <div className="mt-6 flex gap-3 sm:mt-8 sm:gap-4">
               {[
-                { icon: Youtube, href: SOCIAL_LINKS.youtube, label: 'YouTube' },
-                { icon: Instagram, href: SOCIAL_LINKS.instagram, label: 'Instagram' },
-                { icon: Linkedin, href: SOCIAL_LINKS.linkedin, label: 'LinkedIn' },
+                {
+                  icon: Instagram,
+                  href: SOCIAL_LINKS.instagram,
+                  label: "Instagram",
+                },
               ].map((social) => (
                 <motion.a
                   key={social.label}
@@ -53,8 +81,8 @@ export default function Contact() {
                 Pronto para começar?
               </h3>
               <p className="mt-2 text-sm text-white/60 sm:mt-3 sm:text-base">
-                Clique no botão abaixo e fale diretamente com nosso consultor pelo WhatsApp. É
-                rápido, fácil e sem compromisso.
+                Clique no botão abaixo e fale diretamente com nosso consultor
+                pelo WhatsApp. É rápido, fácil e sem compromisso.
               </p>
 
               <div className="mt-6 space-y-3 sm:mt-8 sm:space-y-4">
@@ -91,5 +119,5 @@ export default function Contact() {
         </div>
       </div>
     </section>
-  )
+  );
 }

@@ -73,6 +73,15 @@ export default function Hero() {
         style={{ opacity }}
         className="relative z-10 mx-auto flex min-h-[100svh] max-w-7xl flex-col items-center justify-center px-4 py-20 text-center sm:px-6 lg:px-8"
       >
+        <motion.img
+          src="/igreen-logo-white.png"
+          alt="iGreen Energy"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          className="mb-3 h-auto w-36 sm:mb-4 sm:w-40"
+        />
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}

@@ -8,7 +8,7 @@ import CareerPlan from './components/sections/CareerPlan'
 import Testimonials from './components/sections/Testimonials'
 import CtaSection from './components/sections/CtaSection'
 import Legal from './components/sections/Legal'
-import BlogPosts from './components/sections/BlogPosts'
+
 import Faq from './components/sections/Faq'
 import Contact from './components/sections/Contact'
 import Footer from './components/layout/Footer'
@@ -28,7 +28,7 @@ export default function App() {
         <Testimonials />
         <CtaSection />
         <Legal />
-        <BlogPosts />
+
         <Faq />
         <Contact />
       </main>

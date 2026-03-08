@@ -17,7 +17,7 @@ export default function BusinessOpportunity() {
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
           <AnimatedSection direction="left">
             <div className="relative mx-auto max-w-sm sm:max-w-none">
-              <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-gradient-to-br from-primary to-primary-dark p-1 sm:aspect-square sm:rounded-3xl">
+              <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-primary to-primary-dark p-1 sm:aspect-square sm:rounded-3xl">
                 <div className="flex h-full w-full flex-col items-center justify-center rounded-2xl bg-gradient-to-br from-primary-900 to-primary-dark p-6 text-center sm:rounded-3xl sm:p-8">
                   <motion.div
                     animate={{ scale: [1, 1.05, 1] }}

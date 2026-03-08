@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Sun } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import useScrollDirection from '../../hooks/useScrollDirection'
 import { NAV_ITEMS } from '../../lib/constants'
 
@@ -29,7 +29,11 @@ export default function Navbar() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:py-4 lg:px-8">
           <a href="#hero" className="flex items-center gap-2">
-            <Sun className={`h-7 w-7 sm:h-8 sm:w-8 ${hasBg || mobileOpen ? 'text-primary' : 'text-white'}`} />
+            <img
+              src={hasBg || mobileOpen ? '/igreen-icon.png' : '/igreen-icon-white.png'}
+              alt="iGreen Energy"
+              className="h-8 w-8 sm:h-9 sm:w-9"
+            />
             <span
               className={`font-heading text-lg font-bold sm:text-xl ${hasBg || mobileOpen ? 'text-primary-900' : 'text-white'}`}
             >
